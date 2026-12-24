@@ -7,16 +7,16 @@ ping. The higher your ping, the bigger the difference.
 
 ## Classes
 
-| class | tested | skill list |
-|---|---|---|
-| Lancer | Thousands of casts in real fights with the older stand-alone mod, lancer-sp, and about 3,000 casts in live play with this one. | [Lancer](classes/lancer/README.md) |
-| Gunner | Every covered skill at a training dummy. Not yet in real fights. | [Gunner](classes/gunner/README.md) |
-| Mystic | More than 400 casts in live play, including heals on other players and a real fight. | [Mystic](classes/mystic/README.md) |
-| Priest | Nearly 180 casts in live play, heals on another player included, after more than 400 checked against recorded play. Not yet in real fights. | [Priest](classes/priest/README.md) |
-| Warrior | Live play in dungeons and at a training dummy. In the last session checked, all 452 shown casts were confirmed by the server. | [Warrior](classes/warrior/README.md) |
-| Berserker | 935 casts in live play, charged skills and Axe Block included, all confirmed by the server. Overwhelm's dash not yet tested in play. | [Berserker](classes/berserker/README.md) |
-| Slayer | More than 1,100 casts in live play, at a training dummy and in three boss fights, all confirmed by the server. | [Slayer](classes/slayer/README.md) |
-| Reaper | **Experimental.** Checked against recorded play only. | [Reaper](classes/reaper/README.md) |
+| class | skill list |
+|---|---|
+| Lancer | [Lancer](classes/lancer/README.md) |
+| Gunner | [Gunner](classes/gunner/README.md) |
+| Mystic | [Mystic](classes/mystic/README.md) |
+| Priest | [Priest](classes/priest/README.md) |
+| Warrior | [Warrior](classes/warrior/README.md) |
+| Berserker | [Berserker](classes/berserker/README.md) |
+| Slayer | [Slayer](classes/slayer/README.md) |
+| Reaper | [Reaper](classes/reaper/README.md) |
 
 On any other character the mod does nothing.
 
