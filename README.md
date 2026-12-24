@@ -1,4 +1,4 @@
-# elin-sp 0.22.0
+# Elin SP
 
 Skill prediction ("ping remover") for **Elins**, for TERA Toolbox.
 
@@ -25,8 +25,7 @@ On any other character the mod does nothing.
 When a skill is certain to give you a buff, you see the buff as soon as the server gives it, not one round trip later. The mod
 also counts it for your next presses, such as a skill the buff makes faster. If the server does not confirm the buff, it is taken off again.
 
-**This part is new.** So far it has been played on the Warrior only. For the other classes it was checked against recorded play. If a buff looks
-wrong, type `esp buffs off` and please report it: the rest of the mod works as before.
+This has been tested most on the Warrior. If a buff looks wrong, type `esp buffs off` and please report it: the rest of the mod keeps working.
 
 ## Install
 
@@ -44,8 +43,8 @@ The first few skills after login can feel less smooth while the mod measures you
 **Updating:** Toolbox installs new versions by itself when it starts, and your settings stay. To stop that, set `disableAutoUpdate` to
 `true` in `module.config.json` in the mod's folder. If the file is not there, create it with `{ "disableAutoUpdate": true }`.
 
-Versions before 0.22.0 do not update themselves: replace the old `elin-sp` folder with the new one once. To keep your settings, copy
-`module_settings.json` over from the old folder.
+If there is no `manifest.json` in your `elin-sp` folder, your copy is too old to update itself: replace the folder with the newest one once. To
+keep your settings, copy `module_settings.json` over from the old folder.
 
 ## Commands
 
